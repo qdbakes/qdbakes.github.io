@@ -394,6 +394,26 @@ footer a{
     background:#c79c4a;
 }
 
+.quick-order{
+    text-align:center;
+    margin-top:18px;
+}
+
+.quick-order a{
+    display:inline-block;
+    background:#f4bfd6;
+    color:#744f3a;
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:999px;
+    font-weight:700;
+    transition:.2s ease;
+}
+
+.quick-order a:hover{
+    background:#ebb0ca;
+    transform:translateY(-2px);
+}
 /* =========================
    BACK TO TOP
 ========================= */
@@ -407,4 +427,10 @@ footer a{
     text-decoration:none;
     color:#c79c4a;
     font-weight:600;
+}
+
+.footer-note{
+    text-align:center;
+    max-width:900px;
+    margin:0 auto;
 }
