@@ -428,6 +428,14 @@ footer a{
     color:#c79c4a;
     font-weight:600;
 }
+.order-request-button{
+    background:#f4bfd6;
+    color:#744f3a;
+}
+
+.order-request-button:hover{
+    background:#ebb0ca;
+}
 
 .footer-note{
     text-align:center;
